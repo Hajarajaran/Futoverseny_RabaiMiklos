@@ -1,0 +1,45 @@
+{
+  "futok": [
+    {
+      "futoNeve": "Gipsz Jakab",
+      "idoeredmeny": 5,
+      "teljesites": true,
+      "versenyNeve": "Éves Futóverseny",
+      "helyezes": 3,
+      "id": "PmV0EV8VVvw"
+    },
+    {
+      "futoNeve": "Kovács Péter",
+      "idoeredmeny": 4,
+      "teljesites": true,
+      "versenyNeve": "Éves Futóverseny",
+      "helyezes": 1,
+      "id": "VrR16S3F478"
+    },
+    {
+      "futoNeve": "Nagy Anna",
+      "idoeredmeny": 6,
+      "teljesites": true,
+      "versenyNeve": "Tavaszi Futóverseny",
+      "helyezes": 2,
+      "id": "kkFoqyPx5HA"
+    },
+    {
+      "futoNeve": "Szabó Bence",
+      "idoeredmeny": 8,
+      "teljesites": true,
+      "versenyNeve": "Városi Futóverseny",
+      "helyezes": 5,
+      "id": "FZrRfBQQd1Q"
+    },
+    {
+      "futoNeve": "Tóth Eszter",
+      "idoeredmeny": 16,
+      "teljesites": false,
+      "versenyNeve": "Nyári Futóverseny",
+      "helyezes": 11,
+      "id": "N1r45D3gH6A"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

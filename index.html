@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="hu">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="./src/style.css">
+  <title>Futóverseny</title>
+</head>
+
+<body>
+  <div class="container">
+    <div class="row" style="margin-top: 40px;">
+      <div class="col-sm-12 col-md-4 col-xl-3">
+        <h3 class="cimSzoveg">Futó hozzáadása</h3>
+        <label for="futoNeveInput" class="customLabel">Futó neve:
+          <br><input type="text" name="futoNeveInput" id="futoNeveInput" class="customTextInput"
+            placeholder="pl. Gipsz Jakab">
+        </label><br>
+
+        <label for="idoeredmenyInput" class="customLabel">Időeredmény (perc):
+          <br><input type="number" name="idoeredmenyInput" id="idoeredmenyInput" class="customTextInput"
+            placeholder="pl. 5">
+        </label><br>
+
+        <div class="customLabel">Teljesítette?:
+          <br><input type="radio" class="customRadioInput" name="teljesitesInput" id="teljesitette"
+            value="teljesitette">Igen
+          <br><input type="radio" class="customRadioInput" name="teljesitesInput" id="nemTeljesitette"
+            value="nemTeljesitette">Nem
+        </div>
+
+        <label for="versenyNeveInput" class="customLabel">Verseny neve:
+          <br><input type="text" name="versenyNeveInput" id="versenyNeveInput" class="customTextInput"
+            placeholder="pl. Éves Futóverseny">
+        </label><br>
+
+        <label for="helyezesInput" class="customLabel">Helyezés:
+          <br><input type="number" name="helyezesInput" id="helyezesInput" class="customTextInput" placeholder="pl. 3">
+        </label><br>
+
+        <button id="felvetelButton">Felvétel</button>
+
+        <h3 class="cimSzoveg">Statisztika</h3>
+        <div style="margin-bottom: 30px;">
+          Rekordok száma: <span id="rekordokStat"></span><br>
+          Összes időeredmény: <span id="osszesIdoStat"></span><br>
+          Átlag időeredmény: <span id="atlagIdoStat"></span><br>
+          Teljesítések száma: <span id="teljesitesekStat"></span><br>
+        </div>
+      </div>
+      <div class="col-sm-12 col-md-8 col-xl-9">
+        <h3 class="cimSzoveg">Futóverseny adatbázis</h3>
+        <div class="tableContainer">
+          <table>
+            <thead>
+              <tr>
+                <th>Futó neve</th>
+                <th>Időeredmény (perc)</th>
+                <th>Teljesítette?</th>
+                <th>Verseny neve</th>
+                <th>Helyezés</th>
+                <th>Törlés</th>
+              </tr>
+            </thead>
+            <tbody id="kiiratasElement"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="./src/main.js"></script>
+  </div>
+</body>
+
+</html>

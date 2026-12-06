@@ -1,0 +1,95 @@
+@font-face {
+    font-family: 'SerifDisplay';
+    src: url("./assets/DMSerifDisplay-Regular.ttf") format("truetype");
+}
+
+button {
+    padding: 5px;
+    border-radius: 5px;
+    outline: none;
+    border: none;
+}
+
+.torlesGomb {
+    background-color: rgb(255, 71, 71);
+    color: white;
+    width: 100%;
+    height: 100%;
+}
+
+.torlesGomb:hover {
+    background-color: rgb(216, 61, 61);
+    color: white;
+    width: 100%;
+    height: 100%;
+}
+
+body {
+    font-family: SerifDisplay;
+}
+
+.cimSzoveg {
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.tableContainer {
+    display: flex;
+    justify-content: left;
+    overflow-x: auto;
+}
+
+table {
+    width: min(100%, 700px);
+    width: 100%;
+    border-collapse: collapse;
+    height: min-content;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+th,
+td {
+    border: 2px solid #5f5f5f;
+    padding: 8px;
+    text-align: left;
+
+}
+
+th {
+    background-color: rgb(236, 230, 255);
+}
+
+.customTextInput,
+.customTextInput:active {
+    background-color: rgb(244, 244, 244);
+    border: none;
+    border-radius: 5px;
+    height: 40px;
+    outline: none;
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+}
+
+.customRadioInput {
+    margin-right: 10px;
+}
+
+.customLabel {
+    margin-bottom: 20px;
+    width: 100%;
+}
+
+#felvetelButton {
+    width: 100%;
+    height: 50px;
+    color: white;
+    background-color: rgb(117, 71, 255);
+    margin-bottom: 30px;
+}
+
+#felvetelButton:hover {
+    background-color: rgb(100, 61, 216);
+    color: white;
+}
